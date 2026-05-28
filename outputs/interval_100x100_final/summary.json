@@ -1,0 +1,41 @@
+{
+  "best_threshold": 0.405,
+  "templates_count": 300,
+  "enrollment_errors": 0,
+  "split_metadata": {
+    "users": 100,
+    "impostors": 100,
+    "enroll_count": 3,
+    "validation_count": 1,
+    "test_count": 1,
+    "seed": 42,
+    "eye": null,
+    "disjoint_physical_subjects": true,
+    "total_samples_seen": 2639,
+    "total_subjects_seen": 395
+  },
+  "validation": {
+    "threshold": 0.405,
+    "closed_set_accuracy": 0.89,
+    "open_set_accuracy": 0.935,
+    "FAR": 0.0,
+    "FRR": 0.13,
+    "misidentification_rate": 0.0,
+    "genuine_count": 100,
+    "impostor_count": 100
+  },
+  "test": {
+    "threshold": 0.405,
+    "closed_set_accuracy": 0.89,
+    "open_set_accuracy": 0.905,
+    "FAR": 0.0,
+    "FRR": 0.19,
+    "misidentification_rate": 0.0,
+    "genuine_count": 100,
+    "impostor_count": 100
+  },
+  "notes": [
+    "The threshold was selected on the validation set.",
+    "The final test uses the same threshold without further tuning."
+  ]
+}
